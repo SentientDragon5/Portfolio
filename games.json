@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Scute Scoot",
+    "url": "https://sentientdragon5gamedev.itch.io/scute-scoot",
+    "cover": "https://img.itch.zone/aW1nLzI4MTAwNTY1LnBuZw==/315x250%23c/4ymt9j.png",
+    "tagline": "My Dad can outspin your Dad",
+    "genre": "Action",
+    "web": true
+  },
+  {
+    "title": "AstroFrame",
+    "url": "https://sentientdragon5gamedev.itch.io/astroframeprototype",
+    "cover": "https://img.itch.zone/aW1nLzI5NzEzNTQzLnBuZw==/315x250%23c/39M48h.png",
+    "tagline": "",
+    "genre": "Adventure",
+    "web": false
+  },
+  {
+    "title": "Amoeba",
+    "url": "https://sentientdragon5gamedev.itch.io/amoeba-simulator",
+    "cover": "https://img.itch.zone/aW1nLzIzODE4OTAxLnBuZw==/315x250%23c/%2FG2p1T.png",
+    "tagline": "Play as an amoeba!",
+    "genre": "Adventure",
+    "web": true
+  },
+  {
+    "title": "Osiris",
+    "url": "https://sentientdragon5gamedev.itch.io/osiris",
+    "cover": "https://img.itch.zone/aW1nLzExODk5Njk0LnBuZw==/315x250%23c/Im0VbI.png",
+    "tagline": "A short Hades like prototype.",
+    "genre": "Action",
+    "web": false
+  },
+  {
+    "title": "Spaceship Demo",
+    "url": "https://sentientdragon5gamedev.itch.io/spaceship-demo",
+    "cover": "https://img.itch.zone/aW1nLzExMTc2NTk2LnBuZw==/315x250%23c/S4erNl.png",
+    "tagline": "fly a spaceship!",
+    "genre": "Action",
+    "web": false
+  },
+  {
+    "title": "FTL Like",
+    "url": "https://sentientdragon5gamedev.itch.io/ftl-like",
+    "cover": "https://img.itch.zone/aW1nLzEwNzEzMDQ0LnBuZw==/315x250%23c/Kea0Xc.png",
+    "tagline": "A clone of FTL Faster Than Light combat system",
+    "genre": "Strategy",
+    "web": false
+  },
+  {
+    "title": "Splash Platformer",
+    "url": "https://sentientdragon5gamedev.itch.io/splash-platformer",
+    "cover": "https://img.itch.zone/aW1nLzk4NTAwODIucG5n/315x250%23c/Atd5Z0.png",
+    "tagline": "A Short Platformer about a Frog",
+    "genre": "Platformer",
+    "web": false
+  },
+  {
+    "title": "Animal Transformation",
+    "url": "https://sentientdragon5gamedev.itch.io/animal-transformation",
+    "cover": "https://img.itch.zone/aW1nLzI0Mzk5MDYzLmpwZw==/315x250%23c/M3y3Jt.jpg",
+    "tagline": "",
+    "genre": "Puzzle",
+    "web": true
+  },
+  {
+    "title": "CMPM-170-Sheep-Herding",
+    "url": "https://thryloz.itch.io/cmpm-170-sheep-herding",
+    "cover": "https://img.itch.zone/aW1nLzIzOTY2ODc0LnBuZw==/315x250%23c/h6Q2F5.png",
+    "tagline": "",
+    "genre": "",
+    "web": true
+  },
+  {
+    "title": "Lunar Defense \"RTS\" Prototype",
+    "url": "https://sentientdragon5gamedev.itch.io/space-rts-prototype",
+    "cover": "https://img.itch.zone/aW1nLzIzOTU3MjE0LnBuZw==/315x250%23c/fhxtkv.png",
+    "tagline": "",
+    "genre": "Strategy",
+    "web": true
+  },
+  {
+    "title": "Mushroom Mania",
+    "url": "https://sentientdragon5gamedev.itch.io/mushroom-mania",
+    "cover": "https://img.itch.zone/aW1nLzIzNzQ3MzA0LnBuZw==/315x250%23c/ybla8U.png",
+    "tagline": "A game about Mushrooms eating Mushrooms",
+    "genre": "Action",
+    "web": true
+  }
+]

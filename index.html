@@ -17,7 +17,9 @@
             <nav>
                 <ul>
                     <li><a href="#about">About</a></li>
-                    <li><a href="#work">Work</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#games">Games</a></li>
+                    <li><a href="#resume">Resume</a></li>
                 </ul>
             </nav>
         </div>
@@ -27,73 +29,98 @@
         <main>
             <section class="hero">
                 <h1>Hi, I'm Logan.</h1>
-                <h2>Creative Technologist & HCI Researcher</h2>
-                <p>I am a game designer working on learning how to create intuitive interfaces</p>
+                <h2>Creative Technologist &amp; HCI Researcher</h2>
+                <p>I build games, tools, and interfaces, from a team game shipping on Steam to published research on LLMs as creative partners.</p>
+                <div class="hero-highlights">
+                    <a href="#astroframe"><i class="fab fa-steam"></i> AstroFrame Early Access</a>
+                    <a href="#fdg-paper"><i class="fas fa-scroll"></i> FDG Publication</a>
+                </div>
             </section>
 
             <section id="about">
                 <h2 class="section-title">About Me</h2>
-                <p style="max-width: 800px; color: #aaa; font-size: 1.1rem;">
-                    I am a Computer Science Game Design student at UC Santa Cruz, I am interested in working in Human-Computer Interaction (HCI) and interface design.
-                    I am interested in researching how tools like LLMs can act as collaborative partners.
+                <p class="about-text">
+                    I'm an M.S. Computer Science student at UC San Diego, studying Human-Computer Interaction and FPGA hardware acceleration.
+                    Before that I earned my B.S. in Computer Science: Game Design at UC Santa Cruz, where I worked on procedural generation, LLMs, computer vision, and robotics.
+                    I'm most interested in interface design, and in researching how tools like LLMs can act as collaborative partners rather than replacements.
                 </p>
             </section>
 
-            <section id="work">
+            <section id="projects">
                 <h2 class="section-title">Selected Projects</h2>
                 <ul class="portfolio-list">
                     <li class="portfolio-item">
-                        <div class="project-preview">
-                            <img src=".\ucsc-application\media\lsp.png" alt="Layered Selection Prompting">
+                        <div class="project-preview full">
+                            <img src="media/slip_screenshot.jpg" alt="The SLIP main window: variables, chat, canvas, layer hierarchy, and inspector">
                         </div>
                         <div class="portfolio-header">
-                            <h3>Layered Selection Prompting</h3>
+                            <h3>SLIP: Scriptable Layered Image Processor <span class="date">Oct 2026 – Present</span></h3>
                             <div class="portfolio-links">
+                                <a href="https://github.com/SentientDragon5/SLIP/releases" target="_blank"><i class="fas fa-download"></i> Download</a>
+                                <a href="https://github.com/SentientDragon5/SLIP" target="_blank"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                        </div>
+                        <p>
+                            AI image tools turn a prompt into a finished image, skipping the trial and error where people learn the software and develop their own taste.
+                            I built SLIP to keep that process: every edit is a small, inspectable layer in a YAML file synced with the GUI, and the LLM chat makes edits you can see, undo, or change.
+                        </p>
+                        <div class="contribution-note"><strong>Technologies:</strong> Python, OpenGL, GLSL, NumPy, Gemini API</div>
+                    </li>
+                    <li class="portfolio-item" id="astroframe">
+                        <div class="project-preview">
+                            <iframe width="600" height="400" src="https://www.youtube.com/embed/wfwUGomDkbY" title="AstroFrame Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="portfolio-header">
+                            <h3>AstroFrame <span class="date">Nov 2025 – Present</span></h3>
+                            <div class="portfolio-links">
+                                <a href="https://store.steampowered.com/app/4420390/AstroFrame/" target="_blank"><i class="fab fa-steam"></i> Steam</a>
+                                <a href="https://sentientdragon5gamedev.itch.io/astroframeprototype" target="_blank"><i class="fab fa-itch-io"></i> itch.io</a>
+                            </div>
+                        </div>
+                        <p>
+                            A spaceship building and exploration game where players build, fly, and fight ships, then salvage the wreckage to repair and upgrade their own.
+                            I led the 7-person team from pre-production to its Early Access release on Steam, ran meetings and milestones, and showcased the game at multiple exhibitions at GDC 2026.
+                        </p>
+                        <div class="contribution-note"><strong>Technologies:</strong> Godot, Python, HLSL Shaders, Steamworks, Blender</div>
+                    </li>
+
+                    <li class="portfolio-item" id="fdg-paper">
+                        <div class="project-preview">
+                            <img src="ucsc-application/media/lsp.png" alt="Layered Selection Prompting level editor">
+                        </div>
+                        <div class="portfolio-header">
+                            <h3>Conversational Interactions with Procedural Generators <span class="org">Layered Selection Prompting</span> <span class="date">Sep 2024 – Jun 2025</span></h3>
+                            <div class="portfolio-links">
+                                <a href="https://dl.acm.org/doi/10.1145/3723498.3723788" target="_blank"><i class="fas fa-scroll"></i> Paper</a>
                                 <a href="https://github.com/collectioncard/Layered-Selection-Prompting" target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://llm-map-test.netlify.app/" target="_blank"><i class="fas fa-play"></i> Demo</a>
                             </div>
                         </div>
                         <p>
-                            I was a member of the lab that researched, and developed Layered Selection Prompting, a tool for LLMs to work on tile based maps. The goal is to create a mixed-initative co-creative level editor that allows for LLMs to asisst artists in level design by taking care of arbitrary tasks, while freeing designers to make high level choices and have the map reflect that in realtime.
+                            A paper published at FDG on LLMs as co-creative partners for procedural content generation, built around Layered Selection Prompting:
+                            a mixed-initiative level editor where an LLM works on tile-based maps, taking care of tedious tasks while designers make high-level choices and see the map update in real time.
                         </p>
-                        <div class="contribution-note" style="margin-top: 15px; color: #888; font-size: 0.9rem;">
-                            <strong>Technologies:</strong> LLM, JS
-                        </div>
+                        <p style="margin-top: 10px;">
+                            I built the LLM Map Maker demo using tool calling so the model places objects on a map alongside the user, helped lay the framework and design of the final tool,
+                            and contributed to LLM evaluation, datasets, and the writing of the paper.
+                        </p>
+                        <div class="contribution-note"><strong>Technologies:</strong> LLMs (Gemini), Tool Calling, JavaScript, TypeScript</div>
                     </li>
 
                     <li class="portfolio-item">
                         <div class="project-preview">
-                            <iframe width="600" height="400" src="https://www.youtube.com/embed/QaFhbch7zYs" title="Astroframe Prototype" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                            <img src="ucsc-application/media/logan_arm.png" alt="Slugbotics ARM">
                         </div>
                         <div class="portfolio-header">
-                            <h3>Astroframe Prototype</h3>
+                            <h3>Slugbotics ARM <span class="date">Sep 2023 – Jun 2025</span></h3>
                             <div class="portfolio-links">
-                                <a href="https://sentientdragon5gamedev.itch.io/astroframeprototype" target="_blank"><i class="fas fa-play"></i> Play</a>
+                                <a href="https://github.com/SentientDragon5/Slugbotics" target="_blank"><i class="fab fa-github"></i> Code</a>
                             </div>
                         </div>
                         <p>
-                            I am currently a team of 6 on my capstone project, AstroFrame. It is a spaceship buildng game where players build, fly, and fight spaceships then use the wreckage to repair and improve their own ship. We are aiming for a steam release in June.
+                            A lightweight, open-source 3-DOF robotic arm built with UCSC's robotics club. I worked on the CAD and software, then led the team, onboarding 30 new members and showcasing the arm live at Open Sauce 2024.
                         </p>
-                        <div class="contribution-note" style="margin-top: 15px; color: #888; font-size: 0.9rem;">
-                            <strong>Technologies:</strong> Godot, Figma, Gimp, Blender
-                        </div>
-                    </li>
-
-                    <li class="portfolio-item">
-                        <div class="project-preview">
-                            <img src="ucsc-application\media\logan_arm.png" alt="Slugbotics ARM">
-                        </div>
-                        <div class="portfolio-header">
-                            <h3>Slugbotics ARM</h3>
-                            <div class="portfolio-links">
-                                <a href="https://github.com/SentientDragon5/Slugbotics" target="_blank"><i class="fab fa-github"></i> Repo</a>
-                            </div>
-                        </div>
-                        <p>
-                            I joined UCSC's robotics team, Slugbotics, and helped develop the CAD designs and software. I later led the team in continuing more software.
-                        </p>
-                        <div class="contribution-note" style="margin-top: 15px; color: #888; font-size: 0.9rem;">
-                            <strong>Technologies:</strong> Python, OnShape
-                        </div>
+                        <div class="contribution-note"><strong>Technologies:</strong> Python, YOLO, CoppeliaSim, OnShape</div>
                     </li>
 
                     <li class="portfolio-item">
@@ -101,33 +128,58 @@
                             <iframe width="600" height="400" src="https://www.youtube.com/embed/lpd5-G64UWE" title="3D Climbing Controller" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                         <div class="portfolio-header">
-                            <h3>3D Climbing Controller</h3>
+                            <h3>3D Climbing Controller <span class="date">Aug 2024</span></h3>
                             <div class="portfolio-links">
                                 <a href="https://github.com/SentientDragon5/godot4-climbing-third-person-controller" target="_blank"><i class="fab fa-github"></i> Code</a>
                             </div>
                         </div>
                         <p>
-                            I assisted on an open source movement controller in godot, by implementing a climbing controller to go with the standard walking, jumping, and water movement.  
+                            I contributed a climbing controller to an open-source Godot movement controller, alongside its walking, jumping, and swimming movement.
                         </p>
-                        <div class="contribution-note" style="margin-top: 15px; color: #888; font-size: 0.9rem;">
-                            <strong>Technologies:</strong> Godot
-                        </div>
+                        <div class="contribution-note"><strong>Technologies:</strong> Godot</div>
                     </li>
                 </ul>
+            </section>
+
+            <section id="games">
+                <h2 class="section-title">More Games</h2>
+                <div class="games-strip-wrap">
+                    <div class="games-strip" id="games-strip" aria-label="Games on itch.io">
+                        <div class="games-track" id="games-track"></div>
+                    </div>
+                    <button class="strip-arrow left" data-games-nudge="-1" aria-label="Previous games"><i class="fas fa-chevron-left"></i></button>
+                    <button class="strip-arrow right" data-games-nudge="1" aria-label="Next games"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="resume-actions">
+                    <a class="btn btn-outline" href="https://sentientdragon5gamedev.itch.io/" target="_blank"><i class="fab fa-itch-io"></i> See All on itch.io</a>
+                    <a class="btn btn-outline" href="https://store.steampowered.com/app/4420390/AstroFrame/" target="_blank"><i class="fab fa-steam"></i> AstroFrame on Steam</a>
+                </div>
+            </section>
+
+            <section id="resume">
+                <h2 class="section-title">Resume</h2>
+                <div class="portfolio-item resume-card">
+                    <div class="resume-actions">
+                        <a class="btn" href="https://sentientdragon5.github.io/Resume/shehane_logan_resume.pdf" target="_blank" download><i class="fas fa-download"></i> Download PDF</a>
+                        <a class="btn btn-outline" href="https://sentientdragon5.github.io/Resume/" target="_blank"><i class="fas fa-external-link-alt"></i> View Online</a>
+                    </div>
+                </div>
             </section>
         </main>
 
         <footer>
             <div class="social-links footer-socials" style="margin-bottom: 20px;">
-                <a href="https://github.com/SentientDragon5" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/lashehane/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                <a href="https://sentientdragon5gamedev.itch.io/" target="_blank"><i class="fab fa-itch-io"></i></a>
-                <a href="https://www.youtube.com/channel/UCZEltrbIFCFMIkhtptoBxMw" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://github.com/SentientDragon5" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/lashehane/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://sentientdragon5gamedev.itch.io/" target="_blank" aria-label="itch.io"><i class="fab fa-itch-io"></i></a>
+                <a href="https://www.youtube.com/channel/UCZEltrbIFCFMIkhtptoBxMw" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://sentientdragon5.github.io/Resume/" target="_blank" aria-label="Resume"><i class="fas fa-file-alt"></i></a>
             </div>
-            <p>&copy; 2025 Logan Shehane</p>
+            <p>&copy; 2026 Logan Shehane</p>
         </footer>
     </div>
 
     <!-- <script src="./background.js"></script> -->
+    <script src="games.js"></script>
 </body>
 </html>

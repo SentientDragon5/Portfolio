@@ -30,8 +30,7 @@ body {
     width: 100vw;
     height: 100vh;
     z-index: 0; /* Behind .container (z-index: 1) */
-    pointer-events: none; /* Allows interaction with content below/above */
-}
+    pointer-events: none; /* Allows interaction with content below/above */}
 
 header {
     position: fixed;
@@ -182,6 +181,206 @@ nav a:hover {
     height: 100%;
     object-fit: cover;
     object-position: center;
+}
+
+.project-preview img {
+    max-height: 450px;
+    display: block;
+}
+
+/* Show the whole image uncropped (for UI screenshots) */
+.project-preview.full img {
+    max-height: none;
+    height: auto;
+}
+
+.hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hero-highlights a {
+    border: 1px solid var(--card-border);
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 0.9rem;
+    color: #ccc;
+    text-decoration: none;
+    transition: border-color 0.3s, color 0.3s;
+}
+
+.hero-highlights a:hover {
+    border-color: var(--accent-color);
+    color: var(--text-color);
+}
+
+.hero-highlights i {
+    color: var(--accent-color);
+    margin-right: 6px;
+}
+
+.about-text {
+    max-width: 800px;
+    color: #aaa;
+    font-size: 1.1rem;
+}
+
+.portfolio-header .org {
+    display: block;
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--accent-color);
+}
+
+.portfolio-header .date {
+    display: block;
+    color: #888;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.resume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 5px;
+    border: 1px solid var(--accent-color);
+    background: var(--accent-color);
+    color: var(--bg-color);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--accent-color);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--accent-color);
+}
+
+.btn-outline:hover {
+    background: var(--accent-color);
+    color: var(--bg-color);
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+.portfolio-item {
+    scroll-margin-top: 100px;
+}
+
+/* More Games strip */
+.games-strip-wrap {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.games-strip {
+    overflow: hidden;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+    mask-image: linear-gradient(to right, transparent, #000 50px, #000 calc(100% - 50px), transparent);
+}
+
+.games-strip.dragging {
+    cursor: grabbing;
+}
+
+.games-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    padding: 4px 0;
+    will-change: transform;
+}
+
+.strip-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--card-border);
+    background: rgba(15, 15, 18, 0.85);
+    color: var(--text-color);
+    cursor: pointer;
+    transition: border-color 0.3s, color 0.3s;
+    z-index: 2;
+}
+
+.strip-arrow:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.strip-arrow.left { left: -8px; }
+.strip-arrow.right { right: -8px; }
+
+.game-card {
+    width: 240px;
+    flex-shrink: 0;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: border-color 0.3s;
+}
+
+.game-card:hover,
+.game-card:focus-visible {
+    border-color: var(--accent-color);
+}
+
+.game-card img {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    aspect-ratio: 315 / 250;
+    object-fit: cover;
+    display: block;
+}
+
+.game-info {
+    padding: 12px 15px 15px;
+}
+
+.game-info h4 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.game-info p {
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-bottom: 6px;
+}
+
+.game-tag {
+    font-size: 0.75rem;
+    color: var(--accent-color);
+}
+
+.contribution-note {
+    margin-top: 15px;
+    color: #888;
+    font-size: 0.9rem;
 }
 
 footer {
