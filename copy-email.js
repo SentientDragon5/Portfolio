@@ -1,11 +1,9 @@
-// Clicking an email button copies the address and shows a short "Copied!" note above it.
 (function () {
     async function copy(text) {
         try {
             await navigator.clipboard.writeText(text);
             return true;
         } catch (e) {
-            // Fallback for browsers or contexts without the async clipboard API.
             const ta = document.createElement('textarea');
             ta.value = text;
             ta.style.position = 'fixed';
@@ -13,7 +11,7 @@
             document.body.appendChild(ta);
             ta.select();
             let ok = false;
-            try { ok = document.execCommand('copy'); } catch (err) { /* ignore */ }
+            try { ok = document.execCommand('copy'); } catch (err) {}
             ta.remove();
             return ok;
         }

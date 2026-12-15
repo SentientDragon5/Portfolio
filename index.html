@@ -16,8 +16,8 @@
             <div class="logo">Logan Shehane</div>
             <nav>
                 <ul>
-                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
                     <li><a href="#games">Games</a></li>
                     <li><a href="#resume">Resume</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -52,6 +52,16 @@
                 </dl>
             </section>
 
+            <section id="about">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">
+                    I'm an M.S. Computer Science student at UC San Diego, studying Human-Computer Interaction and FPGA hardware acceleration.
+                    Before that I earned my B.S. in Computer Science: Game Design at UC Santa Cruz, where I worked on game development, procedural generation, LLMs, computer vision, and robotics.
+                    I'm most interested in interface design, and in researching how tools like LLMs can act as collaborative partners rather than replacements.
+                    I'm looking for internships in the Bay Area or San Diego.
+                </p>
+            </section>
+
             <section id="projects">
                 <h2 class="section-title">Selected Projects</h2>
                 <ul class="portfolio-list">
@@ -71,7 +81,7 @@
                             I built SLIP to keep that process: every edit is a small, inspectable layer in a YAML file synced with the GUI, and the LLM chat makes edits you can see, undo, or change.
                         </p>
                         <div class="contribution-note"><strong>Team &amp; role:</strong> Solo project, ongoing</div>
-                        <p class="challenge"><strong>Hardest part:</strong> deciding how to represent the information (layers in a YAML file synced with the GUI). Getting that representation right was critical to an intuitive design.</p>
+                        <p class="challenge"><strong>Greatest challenge:</strong> deciding how to represent the information (layers in a YAML file synced with the GUI). Getting that representation right was critical to an intuitive design.</p>
                         <div class="contribution-note"><strong>Technologies:</strong> Python, OpenGL, GLSL, NumPy, Gemini API</div>
                     </li>
                     <li class="portfolio-item" id="astroframe">
@@ -90,7 +100,7 @@
                             I led the 7-person team from pre-production to its Early Access release on Steam, ran meetings and milestones, and showcased the game at multiple exhibitions at GDC 2026.
                         </p>
                         <div class="contribution-note"><strong>Team &amp; role:</strong> Team of 7, team lead. I built gameplay systems, tech art, and code design. The team project has wrapped up and the game is largely complete.</div>
-                        <p class="challenge"><strong>Hardest part:</strong> scope management over the 6 months. Deciding what to prioritize, cut, and redesign while parallelizing the work across the team.</p>
+                        <p class="challenge"><strong>Greatest challenge:</strong> scope management over the 6 months. Deciding what to prioritize, cut, and redesign while parallelizing the work across the team.</p>
                         <div class="contribution-note"><strong>Technologies:</strong> Godot, Python, HLSL Shaders, Steamworks, Blender</div>
                     </li>
 
@@ -110,7 +120,7 @@
                             A paper published at FDG on LLMs as co-creative partners for procedural content generation, built around Layered Selection Prompting:
                             a mixed-initiative level editor where an LLM works on tile-based maps, taking care of tedious tasks while designers make high-level choices and see the map update in real time.
                         </p>
-                        <p style="margin-top: 10px;">
+                        <p>
                             I built the LLM Map Maker prototype using tool calling so the model places objects on a map alongside the user, helped lay the framework and design of the final tool,
                             and contributed to LLM evaluation, datasets, and the writing of the paper.
                         </p>
@@ -154,25 +164,9 @@
                 </ul>
             </section>
 
-            <section id="about">
-                <h2 class="section-title">About Me</h2>
-                <p class="about-text">
-                    I'm an M.S. Computer Science student at UC San Diego, studying Human-Computer Interaction and FPGA hardware acceleration.
-                    Before that I earned my B.S. in Computer Science: Game Design at UC Santa Cruz, where I worked on game development, procedural generation, LLMs, computer vision, and robotics.
-                    I'm most interested in interface design, and in researching how tools like LLMs can act as collaborative partners rather than replacements.
-                    I'm looking for internships in the Bay Area or San Diego.
-                </p>
-            </section>
-
             <section id="games">
                 <h2 class="section-title">More Games</h2>
-                <div class="games-strip-wrap">
-                    <div class="games-strip" id="games-strip" aria-label="Games on itch.io">
-                        <div class="games-track" id="games-track"></div>
-                    </div>
-                    <button class="strip-arrow left" data-games-nudge="-1" aria-label="Previous games"><i class="fas fa-chevron-left"></i></button>
-                    <button class="strip-arrow right" data-games-nudge="1" aria-label="Next games"><i class="fas fa-chevron-right"></i></button>
-                </div>
+                <div class="games-grid" id="games-grid" aria-label="Games on itch.io"></div>
                 <div class="resume-actions">
                     <a class="btn btn-outline" href="https://sentientdragon5gamedev.itch.io/" target="_blank"><i class="fab fa-itch-io"></i> See All on itch.io</a>
                     <a class="btn btn-outline" href="https://store.steampowered.com/app/4420390/AstroFrame/" target="_blank"><i class="fab fa-steam"></i> AstroFrame on Steam</a>
@@ -201,7 +195,7 @@
         </main>
 
         <footer>
-            <div class="social-links footer-socials" style="margin-bottom: 20px;">
+            <div class="footer-socials">
                 <a href="https://github.com/SentientDragon5" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
                 <a href="https://www.linkedin.com/in/lashehane/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
                 <a href="https://sentientdragon5gamedev.itch.io/" target="_blank" aria-label="itch.io"><i class="fab fa-itch-io"></i></a>

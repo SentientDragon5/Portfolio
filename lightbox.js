@@ -1,4 +1,3 @@
-// Click a project image to see it full size. Click anywhere or press Esc to close.
 (function () {
     const box = document.createElement('div');
     box.className = 'lightbox';

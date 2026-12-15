@@ -10,10 +10,11 @@
 <body>
     <header>
         <div class="header-inner">
-            <div class="logo">SentientDragon5</div>
+            <div class="logo">Logan Shehane</div>
             <nav>
                 <ul>
                     <li><a href="../index.html">Main Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -33,59 +34,78 @@
                 <h2 class="section-title">Technical & Research Work</h2>
                 <ul class="portfolio-list">
                     <li class="portfolio-item">
-                        <div class="project-preview">
-                            <img src="./media/WorldFactsDatabaseMarch.png" alt="Paper Figure">
+                        <div class="project-preview full">
+                            <img src="../media/slip_screenshot.jpg" alt="The SLIP main window: variables, chat, canvas, layer hierarchy, and inspector">
                         </div>
                         <div class="portfolio-header">
-                            <h3>Conversational Interactions with Procedural Generators</h3>
+                            <h3>SLIP: Scriptable Layered Image Processor <span class="date">Oct 2026 – Present</span></h3>
                             <div class="portfolio-links">
-                                <a href="https://dl.acm.org/doi/10.1145/3723498.3723788" target="_blank"><i class="fas fa-external-link-alt"></i> ACM Digital Library</a>
+                                <a href="https://github.com/SentientDragon5/SLIP/releases" target="_blank"><i class="fas fa-download"></i> Download</a>
+                                <a href="https://github.com/SentientDragon5/SLIP" target="_blank"><i class="fab fa-github"></i> Code</a>
                             </div>
                         </div>
                         <p>
-                            A research paper exploring frameworks for LLM-based procedural content generation.
+                            AI image tools turn a prompt into a finished image, skipping the trial and error where people learn the software and develop their own taste.
+                            I built SLIP to keep that process: every edit is a small, inspectable layer in a YAML file synced with the GUI, and the LLM chat makes edits you can see, undo, or change.
                         </p>
-                        <div class="contribution-note">
-                            <strong>My Contribution:</strong> Assisted in writing tool calling code, conducting LLM evaluation, created datasets, and contributed to the writing and editing of the paper.
-                        </div>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Solo project, ongoing</div>
+                        <p class="challenge"><strong>Greatest challenge:</strong> deciding how to represent the information (layers in a YAML file synced with the GUI). Getting that representation right was critical to an intuitive design.</p>
+                        <div class="contribution-note"><strong>Technologies:</strong> Python, OpenGL, GLSL, NumPy, Gemini API</div>
                     </li>
 
                     <li class="portfolio-item">
                         <div class="project-preview">
-                            <img src="https://github.com/SentientDragon5/CMPM-118-LLM-Test/raw/main/example_images/example_trees.png" alt="Map Maker Interface">
+                            <iframe width="600" height="400" src="https://www.youtube.com/embed/wfwUGomDkbY" title="AstroFrame Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                         <div class="portfolio-header">
-                            <h3>CMPM 118 Co-Creative Map Maker</h3>
+                            <h3>AstroFrame <span class="date">Started Nov 2025 · 6-month team project</span></h3>
                             <div class="portfolio-links">
-                                <a href="https://github.com/SentientDragon5/CMPM-118-LLM-Test" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                                <a href="https://store.steampowered.com/app/4420390/AstroFrame/" target="_blank"><i class="fab fa-steam"></i> Steam</a>
+                                <a href="https://sentientdragon5gamedev.itch.io/astroframeprototype" target="_blank"><i class="fab fa-itch-io"></i> itch.io</a>
                             </div>
                         </div>
                         <p>
-                            This was a prototype that helped in the Conversation Interactions with Procedural Generators paper, that I wrote.
+                            A spaceship building and exploration game where players build, fly, and fight ships, then salvage the wreckage to repair and upgrade their own.
+                            I led the 7-person team from pre-production to its Early Access release on Steam, ran meetings and milestones, and showcased the game at multiple exhibitions at GDC 2026.
                         </p>
-                        <div class="contribution-note">
-                            <strong>My Contribution:</strong> Developed the functionality of the application and implemented the tool calling architecture, I recieved help with constrain solving.
-                        </div>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Team of 7, team lead. I built gameplay systems, tech art, and code design. The team project has wrapped up and the game is largely complete.</div>
+                        <p class="challenge"><strong>Greatest challenge:</strong> scope management over the 6 months. Deciding what to prioritize, cut, and redesign while parallelizing the work across the team.</p>
+                        <div class="contribution-note"><strong>Technologies:</strong> Godot, Python, HLSL Shaders, Steamworks, Blender</div>
                     </li>
 
                     <li class="portfolio-item">
-                        <div class="project-preview">
-                            <img src="./media/lsp_poster.png" alt="Layered Selection Prompting Poster">
+                        <div class="project-preview full">
+                            <img src="./media/lsp_poster.png" alt="Layered Selection Prompting research poster">
                         </div>
                         <div class="portfolio-header">
-                            <h3>Layered Selection Prompting</h3>
+                            <h3>Conversational Interactions with Procedural Generators <span class="org">Layered Selection Prompting</span> <span class="date">Sep 2024 – Jun 2025</span></h3>
                             <div class="portfolio-links">
-                                <a href="https://github.com/collectioncard/Layered-Selection-Prompting" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+                                <a href="https://dl.acm.org/doi/10.1145/3723498.3723788" target="_blank"><i class="fas fa-scroll"></i> Paper</a>
+                                <a href="https://github.com/collectioncard/Layered-Selection-Prompting" target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://llm-map-test.netlify.app/" target="_blank"><i class="fas fa-play"></i> Prototype</a>
+                                <a href="https://github.com/SentientDragon5/CMPM-118-LLM-Test" target="_blank"><i class="fab fa-github"></i> Prototype Code</a>
                             </div>
                         </div>
                         <p>
-                            A framework designed to improve the reliability and specificity of LLM outputs through structured selection mechanisms.
+                            A paper published at FDG on LLMs as co-creative partners for procedural content generation, built around Layered Selection Prompting:
+                            a mixed-initiative level editor where an LLM works on tile-based maps, taking care of tedious tasks while designers make high-level choices and see the map update in real time.
                         </p>
-                        <div class="contribution-note">
-                            <strong>My Contribution:</strong> Helped lay the framework for the project, assisted with design choices, and worked on improving the usability of the tool.
-                        </div>
+                        <p>
+                            The LLM Map Maker prototype, first built in CMPM 118, helped inform the paper. I built it using tool calling so the model places objects on a map alongside the user, and I received help with constraint solving.
+                            For the final tool I helped lay the framework and design, and I contributed to the LLM evaluation, the datasets, and the writing and editing of the paper.
+                        </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> 18 co-authors. I built the LLM Map Maker prototype and contributed to the tool design, evaluation, datasets, and writing.</div>
+                        <div class="contribution-note"><strong>Technologies:</strong> LLMs (Gemini), Tool Calling, JavaScript, TypeScript</div>
                     </li>
                 </ul>
+            </section>
+
+            <section id="contact">
+                <h2 class="section-title">Contact</h2>
+                <div class="resume-actions">
+                    <button type="button" class="btn btn-outline copy-email" data-email="lashehane@outlook.com"><i class="fas fa-envelope"></i>lashehane@outlook.com</button>
+                    <a class="btn btn-outline" href="https://www.linkedin.com/in/lashehane/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i>LinkedIn</a>
+                </div>
             </section>
         </main>
     </div>
@@ -93,5 +113,8 @@
     <footer>
         <p>&copy; 2026 Logan Shehane</p>
     </footer>
+
+    <script src="../lightbox.js"></script>
+    <script src="../copy-email.js"></script>
 </body>
 </html>
