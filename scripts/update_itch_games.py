@@ -1,7 +1,7 @@
 """Read the public itch.io profile page and write games.json for the "More Games" strip.
 
 itch.io does not let browsers fetch a user's game list directly (no CORS),
-so this runs on a schedule in GitHub Actions and commits the result.
+so run this by hand after publishing a new game, then commit games.json.
 
 Usage: python scripts/update_itch_games.py
 """

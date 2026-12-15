@@ -1,4 +1,4 @@
-// Loads games.json (kept up to date from itch.io by a daily GitHub Action)
+// Loads games.json (refresh it with: python scripts/update_itch_games.py)
 // into a looping strip that drifts on its own. Visitors can drag it, swipe it
 // with a trackpad, or use the arrow buttons. Motion pauses on hover.
 (async function () {
