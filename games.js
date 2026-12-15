@@ -13,6 +13,20 @@
     } catch (e) {
         games = [];
     }
+    // Only these games are shown, in this order, each with a note on my role.
+    // games.json is regenerated from itch.io, so this curation lives here.
+    const FEATURED = {
+        'scute-scoot': 'Game jam project. I led production and design.',
+        'mushroom-mania': 'Class project, team of 4. I led production.',
+        'amoeba-simulator': 'Class project, team of 4. A test of whether signed distance fields (SDFs) could work as a game mechanic.',
+        'osiris': 'Personal sprint to see how polished I could get a game.'
+    };
+    const slug = (g) => g.url.replace(/\/+$/, '').split('/').pop();
+    games = Object.keys(FEATURED)
+        .map((key) => games.find((g) => slug(g) === key))
+        .filter(Boolean)
+        .map((g) => ({ ...g, note: FEATURED[slug(g)] }));
+
     if (!games.length) { strip.hidden = true; return; } // the itch.io button still works
 
     const card = (g, clone) => {
@@ -40,6 +54,12 @@
             p.textContent = g.tagline;
             info.appendChild(p);
         }
+        if (g.note) {
+            const n = document.createElement('p');
+            n.className = 'game-note';
+            n.textContent = g.note;
+            info.appendChild(n);
+        }
         if (g.web) {
             const tag = document.createElement('span');
             tag.className = 'game-tag';
@@ -50,8 +70,16 @@
         return a;
     };
 
-    // Two copies so the strip loops without a visible jump.
     games.forEach((g) => track.appendChild(card(g, false)));
+
+    // If every card fits, show them as a plain row: no looping, drifting or arrows.
+    if (track.scrollWidth <= strip.clientWidth) {
+        strip.classList.add('static');
+        document.querySelectorAll('[data-games-nudge]').forEach((b) => { b.hidden = true; });
+        return;
+    }
+
+    // Otherwise add a second copy so the strip loops without a visible jump.
     games.forEach((g) => track.appendChild(card(g, true)));
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Logan | Creative Technologist</title>
+    <title>Logan Shehane | Tools Programmer &amp; Game Developer</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -13,13 +13,14 @@
 
     <header>
         <div class="header-inner">
-            <div class="logo">SentientDragon5</div>
+            <div class="logo">Logan Shehane</div>
             <nav>
                 <ul>
-                    <li><a href="#about">About</a></li>
                     <li><a href="#projects">Projects</a></li>
+                    <li><a href="#about">About</a></li>
                     <li><a href="#games">Games</a></li>
                     <li><a href="#resume">Resume</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
         </div>
@@ -29,21 +30,26 @@
         <main>
             <section class="hero">
                 <h1>Hi, I'm Logan.</h1>
-                <h2>Creative Technologist &amp; HCI Researcher</h2>
+                <h2>Tools Programmer &amp; Game Developer</h2>
                 <p>I build games, tools, and interfaces, from a team game shipping on Steam to published research on LLMs as creative partners.</p>
                 <div class="hero-highlights">
                     <a href="#astroframe"><i class="fab fa-steam"></i> AstroFrame Early Access</a>
                     <a href="#fdg-paper"><i class="fas fa-scroll"></i> FDG Publication</a>
                 </div>
+                <div class="hero-contact">
+                    <button type="button" class="btn btn-outline copy-email" data-email="lashehane@outlook.com"><i class="fas fa-envelope"></i>lashehane@outlook.com</button>
+                    <a class="btn btn-outline" href="https://sentientdragon5.github.io/Resume/shehane_logan_resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i>Resume (PDF)</a>
+                    <a class="btn btn-outline" href="https://www.linkedin.com/in/lashehane/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i>LinkedIn</a>
+                    <a class="btn btn-outline" href="https://github.com/SentientDragon5" target="_blank" rel="noopener"><i class="fab fa-github"></i>GitHub</a>
+                </div>
             </section>
 
-            <section id="about">
-                <h2 class="section-title">About Me</h2>
-                <p class="about-text">
-                    I'm an M.S. Computer Science student at UC San Diego, studying Human-Computer Interaction and FPGA hardware acceleration.
-                    Before that I earned my B.S. in Computer Science: Game Design at UC Santa Cruz, where I worked on procedural generation, LLMs, computer vision, and robotics.
-                    I'm most interested in interface design, and in researching how tools like LLMs can act as collaborative partners rather than replacements.
-                </p>
+            <section class="skills" aria-label="Skills">
+                <dl>
+                    <div><dt>Languages</dt><dd>Python, C#, JavaScript/TypeScript, GLSL/HLSL</dd></div>
+                    <div><dt>Engines &amp; tools</dt><dd>Unity, Godot, Blender, Steamworks</dd></div>
+                    <div><dt>Research</dt><dd>Mixed-initiative design, tool development, LLM-assisted development</dd></div>
+                </dl>
             </section>
 
             <section id="projects">
@@ -64,6 +70,8 @@
                             AI image tools turn a prompt into a finished image, skipping the trial and error where people learn the software and develop their own taste.
                             I built SLIP to keep that process: every edit is a small, inspectable layer in a YAML file synced with the GUI, and the LLM chat makes edits you can see, undo, or change.
                         </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Solo project, ongoing</div>
+                        <p class="challenge"><strong>Hardest part:</strong> deciding how to represent the information (layers in a YAML file synced with the GUI). Getting that representation right was critical to an intuitive design.</p>
                         <div class="contribution-note"><strong>Technologies:</strong> Python, OpenGL, GLSL, NumPy, Gemini API</div>
                     </li>
                     <li class="portfolio-item" id="astroframe">
@@ -71,7 +79,7 @@
                             <iframe width="600" height="400" src="https://www.youtube.com/embed/wfwUGomDkbY" title="AstroFrame Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                         </div>
                         <div class="portfolio-header">
-                            <h3>AstroFrame <span class="date">Nov 2025 – Present</span></h3>
+                            <h3>AstroFrame <span class="date">Started Nov 2025 · 6-month team project</span></h3>
                             <div class="portfolio-links">
                                 <a href="https://store.steampowered.com/app/4420390/AstroFrame/" target="_blank"><i class="fab fa-steam"></i> Steam</a>
                                 <a href="https://sentientdragon5gamedev.itch.io/astroframeprototype" target="_blank"><i class="fab fa-itch-io"></i> itch.io</a>
@@ -81,6 +89,8 @@
                             A spaceship building and exploration game where players build, fly, and fight ships, then salvage the wreckage to repair and upgrade their own.
                             I led the 7-person team from pre-production to its Early Access release on Steam, ran meetings and milestones, and showcased the game at multiple exhibitions at GDC 2026.
                         </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Team of 7, team lead. I built gameplay systems, tech art, and code design. The team project has wrapped up and the game is largely complete.</div>
+                        <p class="challenge"><strong>Hardest part:</strong> scope management over the 6 months. Deciding what to prioritize, cut, and redesign while parallelizing the work across the team.</p>
                         <div class="contribution-note"><strong>Technologies:</strong> Godot, Python, HLSL Shaders, Steamworks, Blender</div>
                     </li>
 
@@ -93,7 +103,7 @@
                             <div class="portfolio-links">
                                 <a href="https://dl.acm.org/doi/10.1145/3723498.3723788" target="_blank"><i class="fas fa-scroll"></i> Paper</a>
                                 <a href="https://github.com/collectioncard/Layered-Selection-Prompting" target="_blank"><i class="fab fa-github"></i> Code</a>
-                                <a href="https://llm-map-test.netlify.app/" target="_blank"><i class="fas fa-play"></i> Demo</a>
+                                <a href="https://llm-map-test.netlify.app/" target="_blank"><i class="fas fa-play"></i> Prototype</a>
                             </div>
                         </div>
                         <p>
@@ -101,9 +111,10 @@
                             a mixed-initiative level editor where an LLM works on tile-based maps, taking care of tedious tasks while designers make high-level choices and see the map update in real time.
                         </p>
                         <p style="margin-top: 10px;">
-                            I built the LLM Map Maker demo using tool calling so the model places objects on a map alongside the user, helped lay the framework and design of the final tool,
+                            I built the LLM Map Maker prototype using tool calling so the model places objects on a map alongside the user, helped lay the framework and design of the final tool,
                             and contributed to LLM evaluation, datasets, and the writing of the paper.
                         </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> 18 co-authors. I built the LLM Map Maker prototype and contributed to the tool design, evaluation, datasets, and writing.</div>
                         <div class="contribution-note"><strong>Technologies:</strong> LLMs (Gemini), Tool Calling, JavaScript, TypeScript</div>
                     </li>
 
@@ -120,6 +131,7 @@
                         <p>
                             A lightweight, open-source 3-DOF robotic arm built with UCSC's robotics club. I worked on the CAD and software, then led the team, onboarding 30 new members and showcasing the arm live at Open Sauce 2024.
                         </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Robotics club team, typically about 12 people (as few as 4, as many as 20). I did CAD and software, then led the club.</div>
                         <div class="contribution-note"><strong>Technologies:</strong> Python, YOLO, CoppeliaSim, OnShape</div>
                     </li>
 
@@ -136,9 +148,20 @@
                         <p>
                             I contributed a climbing controller to an open-source Godot movement controller, alongside its walking, jumping, and swimming movement.
                         </p>
+                        <div class="contribution-note"><strong>Team &amp; role:</strong> Solo contribution to <a href="https://github.com/selgesel/godot4-third-person-controller" target="_blank" rel="noopener">selgesel/godot4-third-person-controller</a>. I wrote the climbing movement.</div>
                         <div class="contribution-note"><strong>Technologies:</strong> Godot</div>
                     </li>
                 </ul>
+            </section>
+
+            <section id="about">
+                <h2 class="section-title">About Me</h2>
+                <p class="about-text">
+                    I'm an M.S. Computer Science student at UC San Diego, studying Human-Computer Interaction and FPGA hardware acceleration.
+                    Before that I earned my B.S. in Computer Science: Game Design at UC Santa Cruz, where I worked on game development, procedural generation, LLMs, computer vision, and robotics.
+                    I'm most interested in interface design, and in researching how tools like LLMs can act as collaborative partners rather than replacements.
+                    I'm looking for internships in the Bay Area or San Diego.
+                </p>
             </section>
 
             <section id="games">
@@ -160,9 +183,19 @@
                 <h2 class="section-title">Resume</h2>
                 <div class="portfolio-item resume-card">
                     <div class="resume-actions">
-                        <a class="btn" href="https://sentientdragon5.github.io/Resume/shehane_logan_resume.pdf" target="_blank" download><i class="fas fa-download"></i> Download PDF</a>
-                        <a class="btn btn-outline" href="https://sentientdragon5.github.io/Resume/" target="_blank"><i class="fas fa-external-link-alt"></i> View Online</a>
+                        <a class="btn" href="https://sentientdragon5.github.io/Resume/shehane_logan_resume.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> View PDF in browser</a>
                     </div>
+                </div>
+            </section>
+
+            <section id="contact">
+                <h2 class="section-title">Contact</h2>
+                <p class="about-text">
+                    I'm looking for internships in the Bay Area or San Diego. Email is the best way to reach me.
+                </p>
+                <div class="resume-actions contact-actions">
+                    <button type="button" class="btn btn-outline copy-email" data-email="lashehane@outlook.com"><i class="fas fa-envelope"></i>lashehane@outlook.com</button>
+                    <a class="btn btn-outline" href="https://www.linkedin.com/in/lashehane/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i>LinkedIn</a>
                 </div>
             </section>
         </main>
@@ -181,5 +214,7 @@
 
     <!-- <script src="./background.js"></script> -->
     <script src="games.js"></script>
+    <script src="lightbox.js"></script>
+    <script src="copy-email.js"></script>
 </body>
 </html>

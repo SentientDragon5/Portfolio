@@ -383,6 +383,127 @@ nav a:hover {
     font-size: 0.9rem;
 }
 
+.contribution-note a {
+    color: var(--accent-color);
+}
+
+.contact-actions {
+    margin-top: 25px;
+}
+
+.challenge {
+    margin-top: 12px;
+    color: #aaa;
+    font-size: 0.95rem;
+}
+
+.hero-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+/* Email button: click to copy, with a short "Copied!" note above it. */
+.copy-email {
+    position: relative;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.copy-toast {
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    padding: 4px 10px;
+    border-radius: 4px;
+    background: var(--accent-color);
+    color: var(--bg-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.copy-toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.skills dl {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 18px 22px;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+}
+
+.skills dl > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+}
+
+.skills dt {
+    min-width: 140px;
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+.skills dd {
+    color: #ccc;
+}
+
+.games-strip.static {
+    cursor: default;
+    mask-image: none;
+}
+
+.games-strip.static .games-track {
+    width: auto;
+    flex-wrap: wrap;
+}
+
+.game-note {
+    color: #ccc;
+}
+
+/* Click-to-enlarge images */
+.project-preview img {
+    cursor: zoom-in;
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(0, 0, 0, 0.88);
+    cursor: zoom-out;
+}
+
+.lightbox[hidden] {
+    display: none;
+}
+
+.lightbox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 4px;
+}
+
 footer {
     text-align: center;
     padding: 50px 0;
